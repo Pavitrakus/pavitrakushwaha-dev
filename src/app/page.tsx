@@ -124,7 +124,7 @@ export default function Home() {
         <a href="https://linkedin.com/in/pavitra-kushwaha/" target="_blank" rel="noopener me noreferrer">
           <LinkedinIcon />linkedin
         </a>
-        <a href="https://www.instagram.com/pavitrakuswaha/" target="_blank" rel="noopener me noreferrer">
+        <a href="https://www.instagram.com/pavitrakushwaaha/" target="_blank" rel="noopener me noreferrer">
           <InstagramIcon />instagram
         </a>
         <a href="https://cal.com/pavitrakushwaha" target="_blank" rel="noopener me noreferrer" className="social-cal">

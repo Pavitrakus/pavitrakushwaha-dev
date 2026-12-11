@@ -176,7 +176,7 @@ const jsonLd = {
         "https://github.com/Pavitrakus",
         "https://linkedin.com/in/pavitra-kushwaha/",
         "https://x.com/pavikshw",
-        "https://www.instagram.com/pavitrakuswaha/",
+        "https://www.instagram.com/pavitrakushwaaha/",
         "https://cal.com/pavitrakushwaha",
       ],
     },
@@ -199,7 +199,7 @@ export default function RootLayout({
         <link rel="me" href="https://x.com/pavikshw" />
         <link rel="me" href="https://github.com/Pavitrakus" />
         <link rel="me" href="https://linkedin.com/in/pavitra-kushwaha/" />
-        <link rel="me" href="https://www.instagram.com/pavitrakuswaha/" />
+        <link rel="me" href="https://www.instagram.com/pavitrakushwaaha/" />
         <link rel="me" href="mailto:pavitra@paxus.in" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="icon" href="/favicon.ico" sizes="32x32" />
