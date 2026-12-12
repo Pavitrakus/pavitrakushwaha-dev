@@ -34,7 +34,7 @@ export function PostChrome({ path }: Props) {
       "sent from pavitrakushwaha.dev",
     ].join("\n");
 
-    const mailto = `mailto:pavitra@paxus.in?subject=${encodeURIComponent(
+    const mailto = `mailto:pavitra@isabellasciences.com?subject=${encodeURIComponent(
       `note on ${resolved}`,
     )}&body=${encodeURIComponent(body)}`;
     window.location.href = mailto;

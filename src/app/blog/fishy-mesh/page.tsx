@@ -12,7 +12,7 @@ export default function FishyMeshPage() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (email) {
-      window.location.href = `mailto:pavitra@paxus.in?subject=Notify me when Fishy Mesh is ready&body=hey pavitra, let me know when fishy mesh is done. my email: ${email}`;
+      window.location.href = `mailto:pavitra@isabellasciences.com?subject=Notify me when Fishy Mesh is ready&body=hey pavitra, let me know when fishy mesh is done. my email: ${email}`;
       setSent(true);
     }
   };
