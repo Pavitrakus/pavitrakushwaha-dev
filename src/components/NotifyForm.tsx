@@ -9,7 +9,7 @@ export function NotifyForm() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (email) {
-      window.location.href = `mailto:pavitra@paxus.in?subject=Notify me when you write&body=hey pavitra, ping me when you drop something new. my email: ${email}`;
+      window.location.href = `mailto:pavitra@isabellasciences.com?subject=Notify me when you write&body=hey pavitra, ping me when you drop something new. my email: ${email}`;
       setSent(true);
     }
   };

@@ -301,7 +301,7 @@ export default function Home() {
         most days are split between the vivacity runtime, mpc papers, and
         whatever broke after midnight. if one of those sounds like your
         problem, send it to{" "}
-        <a href="mailto:pavitra@paxus.in">pavitra@paxus.in</a>
+        <a href="mailto:pavitra@isabellasciences.com">pavitra@isabellasciences.com</a>
         . everything else, find me on{" "}
         <a href="https://x.com/pavikshw" target="_blank" rel="noopener noreferrer">
           x @pavikshw

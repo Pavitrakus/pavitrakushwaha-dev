@@ -113,7 +113,7 @@ const jsonLd = {
       "@id": "https://pavitrakushwaha.dev/#person",
       name: "Pavitra Kushwaha",
       url: "https://pavitrakushwaha.dev/",
-      email: "mailto:pavitra@paxus.in",
+      email: "mailto:pavitra@isabellasciences.com",
       jobTitle: ["Engineer", "Founder", "Researcher"],
       description:
         "Pavitra Kushwaha is an engineer, founder, and researcher. He is building Vivacity, a simulation runtime for AI agents, and is a research fellow at IIT Kanpur.",
@@ -200,7 +200,7 @@ export default function RootLayout({
         <link rel="me" href="https://github.com/Pavitrakus" />
         <link rel="me" href="https://linkedin.com/in/pavitra-kushwaha/" />
         <link rel="me" href="https://www.instagram.com/pavitrakushwaaha/" />
-        <link rel="me" href="mailto:pavitra@paxus.in" />
+        <link rel="me" href="mailto:pavitra@isabellasciences.com" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="icon" href="/favicon.ico" sizes="32x32" />
         <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png" />
